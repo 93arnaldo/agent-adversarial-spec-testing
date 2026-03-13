@@ -1,0 +1,10 @@
+# Environment files (except .env.example)
+.env.*
+!.env.example
+
+# Findings (transient — written by test agent)
+FINDINGS.md
+
+# OS
+.DS_Store
+Thumbs.db

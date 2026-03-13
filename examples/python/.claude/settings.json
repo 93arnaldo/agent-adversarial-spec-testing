@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "SubagentStop": [
+      {
+        "matcher": "test-agent",
+        "command": "bash .claude/hooks/check-findings.sh"
+      }
+    ]
+  }
+}
