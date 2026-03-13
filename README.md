@@ -134,7 +134,7 @@ That said, even for lighter projects, the two-agent testing model and spec files
 
 ## Origin
 
-This methodology was developed at [Enera](https://enera.io) while building conversational AI voice agents for EV charging operators. It was born from a specific pain: AI agents writing tests that looked comprehensive but silently confirmed buggy implementations. The structured verdict system and adversarial test agent were the solutions that actually worked.
+This methodology was developed at [Enera](https://getenera.com) while building conversational AI voice agents for EV charging operators. It was born from a specific pain: AI agents writing tests that looked comprehensive but silently confirmed buggy implementations. The structured verdict system and adversarial test agent were the solutions that actually worked.
 
 We open-sourced it because the problem isn't specific to voice AI or EV charging — it's inherent to any team using AI agents to write and test code. If your CI is green but your code is wrong, this is probably why.
 
@@ -151,7 +151,7 @@ Open an issue or PR. Keep contributions focused and well-documented — we pract
 
 ## License
 
-MIT. Use it, adapt it, ship better software.
+MIT. 
 
 ---
 
